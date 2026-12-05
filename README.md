@@ -30,7 +30,7 @@
 
 Hi! I'm **Akriti Shrestha**, a Computing student passionate about building things with code. I enjoy exploring software development, data analysis, and web technologies — turning ideas into working projects one commit at a time.
 
-- <img align="absmiddle" src="https://icongr.am/feather/book-open.svg?size=16&color=58a6ff"/> **BSc (Hons) Computing** — 2nd Year Student
+- <img align="absmiddle" src="https://icongr.am/feather/book-open.svg?size=16&color=58a6ff"/> **BSc (Hons) Computing** — 3rd Year Student
 - <img align="absmiddle" src="https://icongr.am/feather/zap.svg?size=16&color=58a6ff"/> Currently learning: **full-stack web development & data analysis**
 - <img align="absmiddle" src="https://icongr.am/feather/compass.svg?size=16&color=58a6ff"/> Always curious, always building
 - <img align="absmiddle" src="https://icongr.am/feather/mail.svg?size=16&color=58a6ff"/> Reach me on [LinkedIn](https://www.linkedin.com/in/akriti-shrestha-7164533b1)
